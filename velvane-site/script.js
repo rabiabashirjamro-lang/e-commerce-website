@@ -1,26 +1,26 @@
 const $ = (selector) => document.querySelector(selector);
-const money = (amount) => "$" + amount;
+const money = (amount) => "Rs " + amount;
 const WA = "923001234567"; // Your WhatsApp number (country code, no +).
 
 const PRODUCTS = [
   {
     id: 1,
     name: "Nova Sneaker",
-    price: 79,
+    price: 2000,
     img: "images/shoe1.png",
     shift: 0,
   },
   {
     id: 2,
     name: "Classic Runner",
-    price: 65,
+    price: 1500,
     img: "images/shoe2.png",
     shift: 1,
   }, // Runs small: shown one size up.
   {
     id: 3,
     name: "Urban Trek",
-    price: 89,
+    price: 1800,
     img: "images/shoe3.png",
     shift: 0,
   },
