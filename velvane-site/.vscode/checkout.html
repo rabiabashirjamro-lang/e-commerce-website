@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Checkout | VELVANE</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<div id="hdr"></div>
+<main><section><div class="wrap">
+  <h2 class="t">Checkout</h2>
+  <div class="panel" id="empty" hidden><p>Your cart is empty.</p><a class="btn" href="shop.html">Shop sneakers</a></div>
+  <div class="two" id="co">
+    <div class="panel">
+      <h3>Delivery details</h3>
+      <div class="form2">
+        <div class="f"><label for="nm">Full name</label><input id="nm" autocomplete="name"></div>
+        <div class="f"><label for="ph">Phone</label><input id="ph" type="tel" autocomplete="tel" placeholder="03XX XXXXXXX"></div>
+        <div class="f"><label for="em">Email (optional)</label><input id="em" type="email" autocomplete="email"></div>
+        <div class="f"><label for="ct">City</label><input id="ct" autocomplete="address-level2" value="Karachi"></div>
+      </div>
+      <div class="f"><label for="ad">Delivery address</label><input id="ad" autocomplete="street-address"></div>
+      <div class="f"><label for="pay">Payment method</label>
+        <select id="pay"><option>Cash on delivery</option><option>Bank transfer</option><option>Easypaisa / JazzCash</option></select></div>
+      <button class="btn" id="place" style="width:100%">Place order</button>    
