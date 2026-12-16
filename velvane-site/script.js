@@ -1,6 +1,6 @@
 const $ = (selector) => document.querySelector(selector);
 const money = (amount) => "Rs " + amount;
-const WA = "923001234567"; // Your WhatsApp number (country code, no +).
+const WA = "923001234567"; 
 
 const PRODUCTS = [
   {
@@ -13,15 +13,36 @@ const PRODUCTS = [
   {
     id: 2,
     name: "Classic Runner",
-    price: 1500,
+    price: 4000,
     img: "images/shoe2.png",
     shift: 1,
   }, // Runs small: shown one size up.
   {
     id: 3,
     name: "Urban Trek",
-    price: 1800,
+    price: 3500,
     img: "images/shoe3.png",
+    shift: 0,
+  },
+  {
+    id: 4,
+    name: "onyx Sneaker",
+    price: 5000,
+    img: "images/shoe4.png",
+    shift: 0,
+  },
+    {
+    id: 5,
+    name: "sports sneakers",
+    price: 5500,
+    img: "images/shoe6.jpeg",
+    shift: 0,
+  },
+   {
+    id: 6,
+    name: "Buffer sneakers",
+    price: 5500,
+    img: "images/shoe5.png",
     shift: 0,
   },
 ];
@@ -94,9 +115,9 @@ function renderProducts() {
       <div class="pic"><img src="${product.img}" alt="${product.name}"></div>
       <h3>${product.name}</h3>
       <p class="price">${money(product.price)}</p>
-      <p class="rec">${recommendedSize ? "Order EU " + recommendedSize + " for your foot" + (product.shift ? " (sized up)" : "") : "Use the size finder to see your size"}</p>
+      <p class="rec">${recommendedSize ? "Order PK " + recommendedSize + " for your foot" + (product.shift ? " (sized up)" : "") : "Use the size finder to see your size"}</p>
       <select id="size${product.id}" aria-label="Size for ${product.name}">
-        <option value="">Choose size (EU)</option>
+        <option value="">Choose size (PK)</option>
         ${SIZES.map((size) => `<option ${size === recommendedSize ? "selected" : ""}>${size}</option>`).join("")}
       </select>
       <button class="btn" data-id="${product.id}">Add to Cart</button>
