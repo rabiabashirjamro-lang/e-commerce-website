@@ -115,9 +115,9 @@ function renderProducts() {
       <div class="pic"><img src="${product.img}" alt="${product.name}"></div>
       <h3>${product.name}</h3>
       <p class="price">${money(product.price)}</p>
-      <p class="rec">${recommendedSize ? "Order PK " + recommendedSize + " for your foot" + (product.shift ? " (sized up)" : "") : "Use the size finder to see your size"}</p>
+      <p class="rec">${recommendedSize ? "Order EU " + recommendedSize + " for your foot" + (product.shift ? " (sized up)" : "") : "Use the size finder to see your size"}</p>
       <select id="size${product.id}" aria-label="Size for ${product.name}">
-        <option value="">Choose size (PK)</option>
+        <option value="">Choose size (EU)</option>
         ${SIZES.map((size) => `<option ${size === recommendedSize ? "selected" : ""}>${size}</option>`).join("")}
       </select>
       <button class="btn" data-id="${product.id}">Add to Cart</button>
